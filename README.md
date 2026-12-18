@@ -34,7 +34,7 @@ The repository carries the profile page only; read it locally with:
 ```sh
 git clone https://github.com/benmoussa-younes/benmoussa-younes.git
 cd benmoussa-younes
-sed -n '1,40p' README.md
+cat README.md
 ```
 
 Each project's own README gives its prerequisites and first check.
