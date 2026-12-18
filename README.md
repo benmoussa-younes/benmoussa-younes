@@ -24,6 +24,8 @@ Public projects:
 | [core](https://github.com/benmoussa-younes/core) | Foundation libraries for Linux desktop tools on .NET 10 (Native AOT). | LGPL-3.0-or-later |
 | [greetings](https://github.com/benmoussa-younes/greetings) | Graphical login manager for Debian: PAM daemon on tty1 and an Avalonia greeter on DRM/KMS. | GPL-3.0-or-later |
 | [vpn-manager](https://github.com/benmoussa-younes/vpn-manager) | Per-user WireGuard client for Debian GNOME that never prints a private key. | GPL-3.0-or-later |
+| [mailbell](https://github.com/benmoussa-younes/mailbell) | Offline local mbox mail viewer for Debian GNOME, read-only and network-free. | GPL-3.0-or-later |
+| [identity](https://github.com/benmoussa-younes/identity) | CLI for users, groups and rights on Debian, public repository out of the site catalogue. | GPL-3.0-or-later |
 
 ## Get started
 
