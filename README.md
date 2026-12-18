@@ -44,10 +44,9 @@ Each project's own README gives its prerequisites and first check.
 
 ## Contributing
 
-- The profile repository is fork-only: external contributions are not
-  accepted, and issues and discussions stay off.
-- Changes to a project go through that project's own policy; a fork is the
-  supported way.
+- The profile repository is maintained by the owner and published for reading;
+  external contributions are not accepted, and issues and discussions stay off.
+- Changes to a project go through that project's own policy.
 - Security reports: the affected project's `SECURITY.md`, never a public issue.
 
 ## Maintainers
