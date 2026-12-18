@@ -14,7 +14,7 @@ transport), and open-source tooling for Debian, .NET and Linux automation.
 ## Current focus
 
 Building and maintaining the Debian, .NET and Linux automation tooling below,
-and running the BitCrafts product line.
+and maintaining the Debian, .NET and Linux automation tooling below.
 
 ## Public projects
 
@@ -45,5 +45,5 @@ and running the BitCrafts product line.
 
 ## Elsewhere
 
-- [BitCrafts](https://bit-crafts.com) — services and open-source products
+- [Website](https://bit-crafts.com) — services and open-source products
 - [GitHub Sponsors](https://github.com/sponsors/benmoussa-younes) — support the public projects
