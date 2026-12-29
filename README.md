@@ -1,4 +1,4 @@
-![Younes BENMOUSSA — Systems engineer](assets/banner.png)
+![Younes BENMOUSSA — Software engineer](assets/banner.png)
 
 # Younes BENMOUSSA
 
@@ -7,9 +7,9 @@ index of public projects.
 
 ## Why
 
-Systems engineer working on Linux kernel and ARM bring-up, freestanding C11
-systems, Debian and GNOME infrastructure and .NET tooling, with fourteen years
-on critical systems (healthcare, finance, telecoms, transport).
+Software engineer with fourteen years on critical systems (healthcare, finance,
+telecoms, transport), building Linux systems, freestanding C11 runtimes,
+Linux kernel and ARM bring-up, and .NET applications and tooling.
 
 - Website: <https://bit-crafts.com>
 - LinkedIn: <https://linkedin.com/in/ybenmoussa>
