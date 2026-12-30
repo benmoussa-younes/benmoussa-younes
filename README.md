@@ -9,16 +9,15 @@ index of public projects.
 
 Software engineer with fourteen years on critical systems (healthcare, finance,
 telecoms, transport), building Linux systems, freestanding C11 runtimes,
-Linux kernel and ARM bring-up, and .NET applications and tooling.
+and .NET applications and tooling.
 
 - Website: <https://bit-crafts.com>
 - LinkedIn: <https://linkedin.com/in/ybenmoussa>
 - Location: Casablanca, Morocco, remote-friendly (Morocco / France)
 
 Current work (repositories published later): a freestanding C11 stack —
-`library` runtime, `genome` scripting language and runtime, `tools`,
-`graphics`/`ui` — and a mainline Linux 7.3 port for the Samsung Galaxy Tab S6
-Lite (SM-P610, Exynos 9611, arm64) with a Debian forky rootfs.
+`library` runtime, `genome` scripting language and runtime, `tools`, and
+`graphics`/`ui`.
 
 Public projects:
 
